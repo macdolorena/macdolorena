@@ -1,7 +1,6 @@
 
-<!-- BANNER -->
 <div align="center">
-  <img width="100%" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1600&h=430&fit=crop&auto=format" />
+  <img src="./assets/banner-developer.jpg" width="100%" />
 </div>
 
 <br>
@@ -10,36 +9,34 @@
 
 # LORENA MACÊDO MAGALHÃES
 
-### `technology • code • artificial intelligence`
+`developer in progress.`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3000&pause=1000&color=8BAFCB&center=true&vCenter=true&width=500&lines=Exploring+the+world+of+technology;Learning+to+build+something+new;Code+is+just+the+beginning." />
+**Technology · Programming · Artificial Intelligence**
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
-
 <div align="center">
-  <img width="85%" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=350&fit=crop&auto=format" />
+  <img src="./assets/coding.jpg" width="100%" />
 </div>
 
-<br>
+## ABOUT ME
 
 ```text
 NAME       Lorena Macêdo Magalhães
 FOCUS      Technology & Artificial Intelligence
-INTERESTS  Programming, software and innovation
-STATUS     High school student
+INTERESTS  Programming, software development
+STATUS     Student | Learning and building
 ```
 
-I'm interested in understanding how technology works and how code can turn ideas into real projects.
+I am interested in technology, programming and understanding how ideas become real through code.
 
-Currently exploring programming, software development and artificial intelligence.
+Currently exploring software development and artificial intelligence.
 
 ---
 
-## 02 / TECH STACK
+## TECHNOLOGIES
 
 <div align="center">
 
@@ -53,28 +50,29 @@ Currently exploring programming, software development and artificial intelligenc
 
 ---
 
-## 03 / PROJECTS
-
 <div align="center">
-  <img width="85%" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=350&fit=crop&auto=format" />
+  <img src="./assets/code-matrix.jpg" width="100%" />
 </div>
+
+## PROJECTS
 
 ### CALORIA
-`personal project • app development`
 
-An app concept focused on food and nutrition tracking, with the goal of exploring Android development and application design.
+`Android · App concept`
 
-**Status:** In development / learning project.
+An application concept focused on food and nutrition tracking.
+
+A personal project to explore application development and programming.
 
 ---
 
-## 04 / GITHUB ANALYTICS
+## GITHUB
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=lmmagalhaez&show_icons=true&hide_border=true&bg_color=080D14&title_color=8BAFCB&icon_color=8BAFCB&text_color=C5D0DA&include_all_commits=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=lmmagalhaez&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC" />
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lmmagalhaez&layout=compact&hide_border=true&bg_color=080D14&title_color=8BAFCB&text_color=C5D0DA" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lmmagalhaez&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" />
 
 </div>
 
@@ -82,10 +80,12 @@ An app concept focused on food and nutrition tracking, with the goal of explorin
 
 <div align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400&h=180&fit=crop&auto=format" />
+<img src="./assets/astronaut.jpg" width="100%" />
 
-<br>
+<br><br>
 
-<sub>LORENA MACÊDO MAGALHÃES · BUILDING MY WAY INTO TECHNOLOGY</sub>
+`VENI. VIDI. VICI.`
+
+**LORENA MACÊDO MAGALHÃES**
 
 </div>
